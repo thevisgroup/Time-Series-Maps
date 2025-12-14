@@ -1,0 +1,13 @@
+x,y,x_i,y_i,count
+50,upwards,0,0,71
+60,upwards,1,0,151
+70,upwards,2,0,285
+180,upwards,3,0,859
+250,upwards,4,0,205
+400,upwards,5,0,0
+50,downwards,0,0,0
+60,downwards,1,0,52
+70,downwards,2,0,142
+180,downwards,3,0,321
+250,downwards,4,0,857
+400,downwards,5,0,216
